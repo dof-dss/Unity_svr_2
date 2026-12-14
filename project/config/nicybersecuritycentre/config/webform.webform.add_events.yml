@@ -45,12 +45,13 @@ elements: |-
         '#required': true
     strategy_pillar:
       '#type': checkboxes
-      '#title': 'Please select the National Cyber Strategy Pillar that your event aligns with'
+      '#title': 'Please select the National Cyber Action Plan Pillar your event aligns with'
       '#description': '<p>Choose 1 or both of the options.</p>'
       '#description_display': before
       '#options':
-        'Pillar 1 – Cyber Ecosystem': 'Pillar 1 – Cyber Ecosystem'
-        'Pillar 2 – Cyber Resilience': 'Pillar 2 – Cyber Resilience'
+        'Pillar 1. Confront Threats': 'Pillar 1. Confront Threats -- Identify, disrupt and deter cyber threats against the UK.'
+        'Pillar 2. Strengthen Resilience': "Pillar 2. Strengthen Resilience -- Improve the UK's ability to prevent, withstand and recover from cyberattacks."
+        'Pillar 3. Secure Growth': 'Pillar 3. Secure Growth -- Support economic growth through a strong, innovative and skilled cyber security sector.'
       '#required': true
     event_description:
       '#type': textarea
@@ -351,6 +352,7 @@ handlers:
       attachments: false
       twig: false
       theme_name: ''
+      langcode: ''
       parameters: {  }
       debug: false
 variants: {  }
