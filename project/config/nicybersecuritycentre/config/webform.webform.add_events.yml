@@ -46,7 +46,7 @@ elements: |-
     strategy_pillar:
       '#type': checkboxes
       '#title': 'Please select the National Cyber Action Plan Pillar your event aligns with'
-      '#description': '<p>Choose 1 or both of the options.</p>'
+      '#description': '<p>Choose 1 or all of the options.</p>'
       '#description_display': before
       '#options':
         'Pillar 1. Confront Threats': 'Pillar 1. Confront Threats -- Identify, disrupt and deter cyber threats against the UK.'
