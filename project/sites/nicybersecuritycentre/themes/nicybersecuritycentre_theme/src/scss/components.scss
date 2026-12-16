@@ -636,3 +636,17 @@ div.event-info {
     }
   }
 }
+
+#edit-strategy-pillar--wrapper {
+  .js-webform-type-checkbox {
+    display: block;
+
+    .option {
+      display: inline;
+    }
+
+    .webform-element-description {
+      @include adjust-font-size-to(16px);
+    }
+  }
+}
