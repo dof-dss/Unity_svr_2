@@ -223,7 +223,8 @@
                 "Handle configuration collections added during import #3532738": "https://www.drupal.org/files/issues/2025-06-27/configimporter-multisite-null-safety.patch",
                 "Fix TypeError when adding book page": "https://www.drupal.org/files/issues/2023-10-02/book_typeerror-3391063-1.patch",
                 "Menu revision langcode bug fix": "patches/drupal/core/menu-revision-langcode-3446877-drupal-11.4.patch",
-                "Fix Leave preview dialog redirect #3541343": "https://www.drupal.org/files/issues/2026-08-27/3541343-29.patch"
+                "Fix Leave preview dialog redirect #3541343": "https://www.drupal.org/files/issues/2026-08-27/3541343-29.patch",
+                "Fix full pager in media library widget ": "https://git.drupalcode.org/project/drupal/-/merge_requests/16478.diff"
             },
             "drupal/entityqueue": {
                 "Allow unique records only": "https://www.drupal.org/files/issues/2026-09-10/entityqueue-disallow-duplicates-3197148-11.patch"
